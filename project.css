@@ -1,0 +1,64 @@
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+}
+nav img{
+    width: 100px;
+    height: 100px;
+}
+.plan1{
+    display: flex;
+    align-items: center;
+}
+.plan1 a{
+    padding: 8px;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+
+}
+.btn a{
+    padding: 10px;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+}
+.btn button{
+    
+    background-color: black;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 130px;
+    height: 25px;
+}
+.text{
+    text-align: center;
+   
+}
+.text h1{
+    font-size: 50px;
+    font-weight: bolder;
+}
+.text p{
+    font-size: 15px;
+    color: grey;
+    font-weight: lighter;
+}
+.textbut{
+    text-align: center;
+}
+.textbut button{
+    width: 220px;
+    height: 60px;
+    border-radius: 20px;
+    background-color: rgba(31, 145, 18, 0.677);
+    color: white;
+    font-size: medium;
+    font-weight: bold;
+}
+.textbut p{
+    font-size: small;
+    color: grey;
+}
