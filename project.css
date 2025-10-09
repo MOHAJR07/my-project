@@ -62,3 +62,9 @@ nav img{
     font-size: small;
     color: grey;
 }
+.icon{
+    display: flex;
+    justify-content: space-around;
+    font-size: 15px;
+}
+
