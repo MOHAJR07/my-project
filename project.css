@@ -191,8 +191,9 @@ nav img{
   padding: 30px 20px 30px 20px;
   border-radius: 40px;
  margin-top: -250px;
- border: solid 1px;
+ border: solid;
  height: 20vh;
+ 
 }
 .part p{
   margin-left: 600px;
@@ -200,6 +201,7 @@ nav img{
 .amino{
   display: flex;
   align-items: center;
+
 
 }
 .medo img{
@@ -302,4 +304,79 @@ nav img{
 }
 .moha{
     color: white;
+}
+
+
+
+
+
+
+
+
+
+/* *PART444444 */
+.s1{
+  display: flex;
+  justify-content: center;
+}
+.round1{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  border: solid;
+  border-radius: 30px;
+  padding: 20px;
+  width: 80%;
+  margin-bottom: 80px;
+  
+}
+.l7sab{
+  display: flex;
+  gap: 30px;
+  text-align: center;
+}
+.l7sab h1{
+  font-size: 50px;
+}
+.round2{
+  display: flex;
+  justify-content: space-evenly;
+}
+.live{
+  border: solid;
+  border-radius: 10px;
+  padding: 30px;
+}
+.Ecwid{
+  border: solid;
+  border-radius: 10px;
+  padding: 30px;
+}
+.mobile{
+   border: solid;
+  border-radius: 10px;
+  padding: 30px;
+}
+.round3{
+   display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: solid;
+  border-radius: 20px;
+  margin-left: 150px ;
+  margin-right: 150px;
+  padding: 25px;
+
+}
+.bo{
+  text-align: center;
+}
+.round3 button{
+  border: solid;
+  width: 250px;
+  height: 50px;
+  background-color: yellow;
+  font-size: large;
+  border-radius: 10px;
 }
